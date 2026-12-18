@@ -29,16 +29,6 @@
 - title: Experience
   type: time_table
   contents:
-    - title: Blowing Snow Control Paraprofessional Senior
-      institution: Minnesota Department of Transportation
-      year: Aug 2026 – Present
-      description:
-        - Leading GIS tasks to map snow traps and snow fences all acreoss Minnesota.
-        - Assessment of snow traps and fences requiring maintenance.
-        - Analysis of snow traps status based climate and weather data.
-        - Coordinating with blowing snow control team for allocation of priority sites.
-        - Strengthening road safety in extreme winter events.
-
     - title: Graduate Teaching Assistant
       institution: Minnesota State University, Mankato
       year: Aug 2025 – Present
@@ -46,6 +36,16 @@
         - Conducting lab activities for "GIS in Natural Resources", "Remote Sensing", "Conservation of Natural Resources", and "Introduction to Physical Geography" courses .
         - Student support in spatial analysis using ArcGIS Pro, ENVI, and Google Earth Pro.
         - Semester based project support to undergraduate students.
+        
+    - title: Blowing Snow Control Paraprofessional Senior
+      institution: Minnesota Department of Transportation
+      year: Aug 2026 – Dec 2026
+      description:
+        - Lead GIS tasks to map snow traps and snow fences all acreoss Minnesota.
+        - Assessment of snow traps and fences requiring maintenance.
+        - Analysis of snow traps status based climate and weather data.
+        - Coordinated with blowing snow control team for allocation of priority sites.
+        - Worked in strengthening road safety in extreme winter events.
 
     - title: GIS Intern
       institution: Austin Utilities, Minnesota

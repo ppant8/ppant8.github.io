@@ -265,8 +265,8 @@ display_categories: ["external-services"] # these categories will be displayed o
 # -----------------------------------------------------------------------------
 
 scholar:
-  last_name: [Bista]
-  first_name: [Srisha]
+  last_name: [Pant]
+  first_name: [Pragya]
 
   style: apa
   locale: en

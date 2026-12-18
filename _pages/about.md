@@ -29,7 +29,7 @@ Hello! I’m **Pragya Pant**, a GIS analyst and geospatial researcher completing
 
 My work focuses on **spatial analysis** using **Geographic Information Systems (GIS)**, **remote sensing** and **machine learning**. I am passionate about glaciers, understanding climate induced disasters, hazard modeling and prediction, and applying technical and scientific insights to improving disaster management, and promoting resilience.
 
-Currently, I serve as a **Graduate Teaching Assistant** at Minnesota State University, Mankato, leading lab activities on physical geogrphy and application of GIS and remote sensing for conservation of natural resources. I am also an intern at Minnesota Department of Transportation with the role **Blowing Snow Control GIS Expert** where I implement my GIS mapping and cartographic skills to ensure safe transportation during extreme winter events across Minnesota.
+Currently, I serve as a **Graduate Teaching Assistant** at Minnesota State University, Mankato, leading lab activities on physical geogrphy and application of GIS and remote sensing for conservation of natural resources. I have also worked as an intern at Minnesota Department of Transportation with the role **Blowing Snow Control GIS Expert** where I implemented my GIS mapping and cartographic skills to ensure safe transportation during extreme winter events across Minnesota.
 
 Outside of work, I enjoy **hiking**, **trekking**, **traveling**, and learning from diverse cultures and landscapes.
 
